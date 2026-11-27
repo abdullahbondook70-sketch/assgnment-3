@@ -1,0 +1,17 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    long long x, y;
+    cin >> x >> y;
+
+    long long result = 1;
+
+    for (int i = 1; i <= y; i++) {
+        result *= x;
+    }
+
+    cout << result << endl;
+
+    return 0;
+}
