@@ -1,0 +1,22 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int num, maxNum = 0;
+
+    while (true) {
+        cin >> num;
+
+        if (num < 0) {
+            break;
+        }
+
+        if (num > maxNum) {
+            maxNum = num;
+        }
+    }
+
+    cout << maxNum;
+
+    return 0;
+}
